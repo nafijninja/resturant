@@ -1,0 +1,27 @@
+{
+  "database": "supabase",
+  "databaseOptions": {
+    "supabase": {
+      "enabled": true
+    },
+    "sqlite": {
+      "enabled": false,
+      "filename": "restaurant.db"
+    },
+    "mongodb": {
+      "enabled": false,
+      "uri": "mongodb://localhost:27017/restaurant"
+    },
+    "json": {
+      "enabled": false,
+      "dataDir": "./data"
+    }
+  },
+  "app": {
+    "name": "Restaurant E-Commerce",
+    "port": 5173,
+    "enableAuth": true,
+    "enableReservations": true,
+    "enableOrders": true
+  }
+}
